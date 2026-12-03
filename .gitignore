@@ -1,0 +1,11 @@
+/dist/
+/.cache/
+/bin/
+*.test
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+
+# Generated verification output is curated explicitly for each delivery.
+/evidence/

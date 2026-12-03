@@ -1,0 +1,388 @@
+{
+  "schema": "magic-effects/1",
+  "name": "Kinetic title",
+  "description": "Bold two-line title with a sliding graphic. Change the headline, subheading and logo.",
+  "author": "Magic Effects by Magic Hour",
+  "license": "CC0-1.0",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 5,
+  "background": "#18191c",
+  "referenceId": "kinetic-title",
+  "layers": [
+    {
+      "id": "title-subheading",
+      "name": "Subheading",
+      "type": "text",
+      "visible": true,
+      "locked": false,
+      "slot": "Subheading",
+      "x": 0.099,
+      "y": 0.714,
+      "w": 0.6,
+      "h": 0.075,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.099,
+          "y": 0.739,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 19,
+          "x": 0.099,
+          "y": 0.739,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 43,
+          "x": 0.099,
+          "y": 0.714,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.099,
+          "y": 0.714,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.099,
+          "y": 0.689,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "text": "MAKE EVERY FRAME YOURS",
+      "font": "MFX Sans",
+      "fontSize": 29,
+      "fontWeight": 400,
+      "color": "#a6a7ad",
+      "align": "left",
+      "maxLines": 2
+    },
+    {
+      "id": "title-headline",
+      "name": "Headline",
+      "type": "text",
+      "visible": true,
+      "locked": false,
+      "slot": "Headline",
+      "x": 0.094,
+      "y": 0.465,
+      "w": 0.6,
+      "h": 0.4,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.094,
+          "y": 0.555,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 6,
+          "x": 0.094,
+          "y": 0.555,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 32,
+          "x": 0.094,
+          "y": 0.465,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.094,
+          "y": 0.465,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.094,
+          "y": 0.44,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "text": "MAKE IT\nMOVE",
+      "font": "MFX Sans",
+      "fontSize": 184,
+      "fontWeight": 700,
+      "color": "#f7f4eb",
+      "align": "left",
+      "maxLines": 3
+    },
+    {
+      "id": "title-logo",
+      "name": "Graphic or logo",
+      "type": "image",
+      "visible": true,
+      "locked": false,
+      "slot": "Logo",
+      "x": 0.809,
+      "y": 0.4759,
+      "w": 0.121,
+      "h": 0.352,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.929,
+          "y": 0.4759,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 9,
+          "x": 0.929,
+          "y": 0.4759,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 33,
+          "x": 0.809,
+          "y": 0.4759,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.809,
+          "y": 0.4759,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.809,
+          "y": 0.45089999999999997,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "asset": "data:image/png;base64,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",
+      "naturalWidth": 320,
+      "naturalHeight": 512
+    },
+    {
+      "id": "title-logo-panel",
+      "name": "Logo panel",
+      "type": "shape",
+      "visible": true,
+      "locked": false,
+      "slot": null,
+      "x": 0.809,
+      "y": 0.4759,
+      "w": 0.1328,
+      "h": 0.412,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.929,
+          "y": 0.4759,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 7,
+          "x": 0.929,
+          "y": 0.4759,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 31,
+          "x": 0.809,
+          "y": 0.4759,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.809,
+          "y": 0.4759,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.809,
+          "y": 0.45089999999999997,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "shape": "rect",
+      "color": "#f7da3c"
+    },
+    {
+      "id": "title-eyebrow",
+      "name": "Eyebrow",
+      "type": "text",
+      "visible": true,
+      "locked": false,
+      "slot": null,
+      "x": 0.099,
+      "y": 0.184,
+      "w": 0.65,
+      "h": 0.06,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.099,
+          "y": 0.209,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 23,
+          "x": 0.099,
+          "y": 0.184,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.099,
+          "y": 0.184,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.099,
+          "y": 0.159,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "text": "A LITTLE TYPE. A LOT OF ENERGY.",
+      "font": "MFX Sans",
+      "fontSize": 26,
+      "fontWeight": 400,
+      "color": "#a6a7ad",
+      "align": "left",
+      "maxLines": 1
+    },
+    {
+      "id": "title-accent-rule",
+      "name": "Accent rule",
+      "type": "shape",
+      "visible": true,
+      "locked": false,
+      "slot": null,
+      "x": 0.1279,
+      "y": 0.2366,
+      "w": 0.0573,
+      "h": 0.0111,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.1279,
+          "y": 0.2366,
+          "scale": 1,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 3,
+          "x": 0.1279,
+          "y": 0.2366,
+          "scale": 1,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 25,
+          "x": 0.1279,
+          "y": 0.2366,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.1279,
+          "y": 0.2366,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.1279,
+          "y": 0.2116,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "shape": "rect",
+      "color": "#f7da3c"
+    }
+  ]
+}

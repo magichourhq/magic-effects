@@ -1,0 +1,440 @@
+{
+  "schema": "magic-effects/1",
+  "name": "Lower third",
+  "description": "A name, role and original geometric logo. Staggered movement keeps the introduction readable.",
+  "author": "Magic Effects by Magic Hour",
+  "license": "CC0-1.0",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 5,
+  "background": "#18191c",
+  "referenceId": "lower-third",
+  "layers": [
+    {
+      "id": "lower-role",
+      "name": "Role",
+      "type": "text",
+      "visible": true,
+      "locked": false,
+      "slot": "Role",
+      "x": 0.2052,
+      "y": 0.8,
+      "w": 0.455,
+      "h": 0.072,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.2332,
+          "y": 0.8,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 24,
+          "x": 0.2332,
+          "y": 0.8,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 47,
+          "x": 0.2052,
+          "y": 0.8,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.2052,
+          "y": 0.8,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.2052,
+          "y": 0.775,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "text": "Creative Director",
+      "font": "MFX Sans",
+      "fontSize": 33,
+      "fontWeight": 400,
+      "color": "#a6a7ad",
+      "align": "left",
+      "maxLines": 2
+    },
+    {
+      "id": "lower-name",
+      "name": "Name",
+      "type": "text",
+      "visible": true,
+      "locked": false,
+      "slot": "Name",
+      "x": 0.2036,
+      "y": 0.7398,
+      "w": 0.455,
+      "h": 0.09,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.2316,
+          "y": 0.7398,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 18,
+          "x": 0.2316,
+          "y": 0.7398,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 41,
+          "x": 0.2036,
+          "y": 0.7398,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.2036,
+          "y": 0.7398,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.2036,
+          "y": 0.7148,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "text": "ALEX RIVERA",
+      "font": "MFX Sans",
+      "fontSize": 64,
+      "fontWeight": 700,
+      "color": "#f7f4eb",
+      "align": "left",
+      "maxLines": 2
+    },
+    {
+      "id": "lower-logo",
+      "name": "Logo",
+      "type": "image",
+      "visible": true,
+      "locked": false,
+      "slot": "Logo",
+      "x": 0.1484,
+      "y": 0.7704,
+      "w": 0.084,
+      "h": 0.14,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.02840000000000001,
+          "y": 0.8034,
+          "scale": 100,
+          "rotation": -22,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 10,
+          "x": 0.02840000000000001,
+          "y": 0.8034,
+          "scale": 100,
+          "rotation": -22,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 36,
+          "x": 0.1484,
+          "y": 0.7704,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.1484,
+          "y": 0.7704,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.1484,
+          "y": 0.7454,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "asset": "data:image/png;base64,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",
+      "naturalWidth": 512,
+      "naturalHeight": 512
+    },
+    {
+      "id": "lower-rule",
+      "name": "Accent rule",
+      "type": "shape",
+      "visible": true,
+      "locked": false,
+      "slot": null,
+      "x": 0.3854,
+      "y": 0.6801,
+      "w": 0.5833,
+      "h": 0.0065,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.2654,
+          "y": 0.7131000000000001,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 10,
+          "x": 0.2654,
+          "y": 0.7131000000000001,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 36,
+          "x": 0.3854,
+          "y": 0.6801,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.3854,
+          "y": 0.6801,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.3854,
+          "y": 0.6551,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "shape": "rect",
+      "color": "#f7da3c"
+    },
+    {
+      "id": "lower-panel",
+      "name": "Lower third panel",
+      "type": "shape",
+      "visible": true,
+      "locked": false,
+      "slot": null,
+      "x": 0.3854,
+      "y": 0.7657,
+      "w": 0.5833,
+      "h": 0.1778,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.2654,
+          "y": 0.7987000000000001,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 10,
+          "x": 0.2654,
+          "y": 0.7987000000000001,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 36,
+          "x": 0.3854,
+          "y": 0.7657,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.3854,
+          "y": 0.7657,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.3854,
+          "y": 0.7407,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "shape": "rect",
+      "color": "#232429"
+    },
+    {
+      "id": "lower-eyebrow",
+      "name": "Eyebrow",
+      "type": "text",
+      "visible": true,
+      "locked": false,
+      "slot": null,
+      "x": 0.09375,
+      "y": 0.139,
+      "w": 0.82,
+      "h": 0.07,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.09375,
+          "y": 0.164,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 26,
+          "x": 0.09375,
+          "y": 0.139,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.09375,
+          "y": 0.139,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.09375,
+          "y": 0.11400000000000002,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "text": "A NAME. A ROLE. A STRONG FIRST IMPRESSION.",
+      "font": "MFX Sans",
+      "fontSize": 26,
+      "fontWeight": 400,
+      "color": "#a6a7ad",
+      "align": "left",
+      "maxLines": 1
+    },
+    {
+      "id": "lower-top-line",
+      "name": "Composition rule",
+      "type": "shape",
+      "visible": true,
+      "locked": false,
+      "slot": null,
+      "x": 0.5,
+      "y": 0.218,
+      "w": 0.8125,
+      "h": 0.0018,
+      "keyframes": [
+        {
+          "frame": 0,
+          "x": 0.5,
+          "y": 0.218,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 23,
+          "x": 0.5,
+          "y": 0.218,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-out"
+        },
+        {
+          "frame": 126,
+          "x": 0.5,
+          "y": 0.218,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 100,
+          "easing": "ease-in"
+        },
+        {
+          "frame": 149,
+          "x": 0.5,
+          "y": 0.193,
+          "scale": 100,
+          "rotation": 0,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ],
+      "shape": "rect",
+      "color": "#313237"
+    }
+  ]
+}

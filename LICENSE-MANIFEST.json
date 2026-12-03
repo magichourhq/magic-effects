@@ -1,0 +1,472 @@
+{
+  "schema": "magic-effects.license-manifest/1",
+  "application": "Magic Effects by Magic Hour",
+  "created_at_utc": "2026-12-03T04:27:22.777683+00:00",
+  "scope": "Local source, documentation, vendored renderer/fonts, original samples/references and verified original variant fixtures. Compiled executables and install archives are covered by the separate package manifest.",
+  "license_precedence": "Application source and documentation are MIT, except identified CC0 original sample/reference files and third-party files that retain their own licenses. Fonts retain their license even where their glyphs appear in original previews.",
+  "hash_algorithm": "SHA-256",
+  "integrity_note": "File entries hash actual local bytes when this manifest last changed. Run scripts/refresh_manifest.py --check after source edits. The manifest excludes itself to avoid recursion. Package manifests separately hash selected verification evidence and compiled executables.",
+  "components": [
+    {
+      "id": "magic-effects-application",
+      "name": "Magic Effects application source and documentation",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Magic Hour",
+      "bundled": true,
+      "notice": {
+        "path": "LICENSE",
+        "sha256": "2e1fda9ef38f7871f4e65aac450c38b84a3c72166d71d0fce1a44e81c4b16169",
+        "bytes": 1067
+      },
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "97caad8de4128d4d4b50f1d7751b595148ca2eb64e7e494b4b28a2d7744e67f8",
+          "bytes": 149
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "2e1fda9ef38f7871f4e65aac450c38b84a3c72166d71d0fce1a44e81c4b16169",
+          "bytes": 1067
+        },
+        {
+          "path": "README.md",
+          "sha256": "e605e8776e77e831a42ca1ff1178d0a88070e7ad285cf4147f057c04517742ae",
+          "bytes": 6317
+        },
+        {
+          "path": "docs/AFTER-EFFECTS-WORKFLOWS.md",
+          "sha256": "630b1d0d31564f89296055ff90443c1ec4cfdb4ddee48c21c7f1ab427d2a72b1",
+          "bytes": 7046
+        },
+        {
+          "path": "docs/BASE-DECISION.md",
+          "sha256": "42ca465f84ff0107d38c6cc810ddd65fcaf0bf0b8000eaa6b8c44349fe79ea15",
+          "bytes": 10963
+        },
+        {
+          "path": "docs/BENCHMARK.md",
+          "sha256": "5960a255b0de9b922430715d13c38d5de91202470c14a40188149a99f00dabc4",
+          "bytes": 2871
+        },
+        {
+          "path": "docs/EXPORT-SPEC.md",
+          "sha256": "27975e35bc1037a7d90fa127a7468c69c066b220210ff42df20adf3580d3338a",
+          "bytes": 1640
+        },
+        {
+          "path": "docs/OFFLINE-INSTALL.md",
+          "sha256": "de828b86b7d1f4b860500ecb7be7482405198d3de7f18cb4d6dd0ae327d852d6",
+          "bytes": 3929
+        },
+        {
+          "path": "docs/TEMPLATE-FORMAT.md",
+          "sha256": "ccfb91dc485c7a061294faa9f91e3a9b920ca9cd39c8dc62b6d6d522c256ee3d",
+          "bytes": 13013
+        },
+        {
+          "path": "docs/VERIFICATION.md",
+          "sha256": "968b96688805373c9f08cef8ad34acc0eb2d058a6f834651d16fc5a32b6ef0b7",
+          "bytes": 5417
+        },
+        {
+          "path": "docs/assets/editor.png",
+          "sha256": "1f69b447522115a11acef41bc257530224b3f8d2411870848a9f0b4908b69da1",
+          "bytes": 169970
+        },
+        {
+          "path": "go.mod",
+          "sha256": "58b4db7f79ccdcefc443aab5e9fb4735c11cee945c47767978bae0bbb23f7fb9",
+          "bytes": 43
+        },
+        {
+          "path": "main.go",
+          "sha256": "6755ae53697da897bc26c923ef25234f96d3a89d9683871d03628812f16350c0",
+          "bytes": 18135
+        },
+        {
+          "path": "public/app.js",
+          "sha256": "e2f95b8d9cae4f8c87e5f27baf5c5e791ce434e6c631248548814070b98f6b5d",
+          "bytes": 47645
+        },
+        {
+          "path": "public/engine.js",
+          "sha256": "b6ee1a626d046374c1f36b904dc3e91d23f08724e4340f295a04ee66f20ef70f",
+          "bytes": 29319
+        },
+        {
+          "path": "public/index.html",
+          "sha256": "7a20861321ad9b55eb877545ef644beeb0253fd6a760fae15b9264f08f9f03eb",
+          "bytes": 14164
+        },
+        {
+          "path": "public/style.css",
+          "sha256": "5ff1dc50cea3a4bb11b9a816de666500ab8bebb6985fbe9bc4570533bc6f1723",
+          "bytes": 31231
+        },
+        {
+          "path": "scripts/build.sh",
+          "sha256": "d841cd08a8c5f5c555e9226b56abbf7c09c15808b1ea04d87e0abf2f44eed774",
+          "bytes": 717
+        },
+        {
+          "path": "scripts/install.sh",
+          "sha256": "0ace5392d6f71c2be32bc1066f9e25d2241f15521e3bbf052d198e28c30eacfd",
+          "bytes": 1474
+        },
+        {
+          "path": "scripts/refresh_manifest.py",
+          "sha256": "927e221047d3bb56ba7d6cba166ff10068e7c444bb9f26ccaf2d1aa080118721",
+          "bytes": 11272
+        },
+        {
+          "path": "tests/backend-contract.py",
+          "sha256": "7f8c6223d866d7dcecd6aa959f94bd67d03e847e4a1c5d25dae4cda138fd9f17",
+          "bytes": 10247
+        },
+        {
+          "path": "tests/behavior.cjs",
+          "sha256": "7b099a4d75f44f2cc2ec018ddafd49f0be05bd5f2c5a91a830904d342089e047",
+          "bytes": 8976
+        },
+        {
+          "path": "tests/benchmark.cjs",
+          "sha256": "f00ab21e58ee310bb0eeced58f92953b90ed3ce0ca8b5ea93cba1a2e88a07d86",
+          "bytes": 31002
+        },
+        {
+          "path": "tests/duration-regressions.cjs",
+          "sha256": "cd47369ddb52f7a7d1a0dbe604c20356cc3c6640d53e2424affbd698891994e1",
+          "bytes": 16156
+        },
+        {
+          "path": "tests/editor-check.sh",
+          "sha256": "62e2cfdd74762c85bd3c8680afd05cdd10e83354ffc4300ef24a6a711dab8ecd",
+          "bytes": 20821
+        },
+        {
+          "path": "tests/endurance.cjs",
+          "sha256": "4119670b25c09b7e032624bff6389ef0f9b69d3f85af7beb15c43dc909fd109a",
+          "bytes": 41260
+        },
+        {
+          "path": "tests/offline-ui.cjs",
+          "sha256": "360d577e9675e45b0f1a3ae7f41de648518878ecb15b37d095f7a314d4783166",
+          "bytes": 2851
+        },
+        {
+          "path": "tests/regressions.cjs",
+          "sha256": "033bc7a773e7b5dcd2d6dc8d9c64013e62632f1644ca925073d5064f5e7662cf",
+          "bytes": 12998
+        },
+        {
+          "path": "tests/ui-smoke.cjs",
+          "sha256": "7d17a9547cd05702d11a176381a476240b09d087cd4bb868cea1eaef20fedd91",
+          "bytes": 4091
+        },
+        {
+          "path": "tests/verify-demo.py",
+          "sha256": "504c19bd5ab8d840159934556f6e43eb7df4bdc00068d698ab3439b98b8d48c3",
+          "bytes": 5694
+        }
+      ]
+    },
+    {
+      "id": "lottie-web",
+      "name": "lottie-web",
+      "version": "5.13.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2015 Bodymovin",
+      "bundled": true,
+      "role": "Existing SVG and Canvas animation renderer. No renderer is fetched from a CDN at runtime.",
+      "source_provenance": "Pinned upstream v5.13.0, as recorded in docs/BASE-DECISION.md; the vendored code declares lottie.version=\"5.13.0\".",
+      "upstream": "https://github.com/airbnb/lottie-web/tree/v5.13.0",
+      "notice": {
+        "path": "LICENSES/lottie-web-MIT.txt",
+        "sha256": "9d8d4d8b4bb99572ee8b51025a30b8493d949798cac465c6c15b1b29420bcb06",
+        "bytes": 1075
+      },
+      "files": [
+        {
+          "path": "public/vendor/lottie.min.js",
+          "sha256": "2eb762973aec914d981f426123040bfac9d26217239605e225ddc7cee17618ac",
+          "bytes": 305704
+        }
+      ]
+    },
+    {
+      "id": "dejavu-sans",
+      "name": "DejaVu Sans Regular and Bold",
+      "license": "Bitstream-Vera AND LicenseRef-DejaVu-Public-Domain",
+      "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved. DejaVu changes are in the public domain.",
+      "bundled": true,
+      "runtime_family_alias": "MFX Sans",
+      "upstream": "https://dejavu-fonts.github.io/",
+      "conditions": "Retain the font copyright, trademark and permission notice. The font naming and standalone-sale conditions remain applicable. The Debian packaging GPL section in the provenance notice does not change the font glyph license.",
+      "notices": [
+        {
+          "path": "LICENSES/DejaVu.txt",
+          "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+          "bytes": 3859
+        },
+        {
+          "path": "references/fonts/DEJAVU-LICENSE.txt",
+          "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+          "bytes": 3859
+        }
+      ],
+      "files": [
+        {
+          "path": "public/fonts/DejaVuSans-Bold.ttf",
+          "sha256": "5c1247acef7f2b8522a31742c76d6adcb5569bacc0be7ceaa4dc39dd252ce895",
+          "bytes": 708920
+        },
+        {
+          "path": "public/fonts/DejaVuSans.ttf",
+          "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+          "bytes": 759720
+        },
+        {
+          "path": "references/fonts/DejaVuSans-Bold.ttf",
+          "sha256": "5c1247acef7f2b8522a31742c76d6adcb5569bacc0be7ceaa4dc39dd252ce895",
+          "bytes": 708920
+        },
+        {
+          "path": "references/fonts/DejaVuSans.ttf",
+          "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+          "bytes": 759720
+        }
+      ]
+    },
+    {
+      "id": "original-samples-and-references",
+      "name": "Original Magic Effects sample templates, graphics, reference sources and previews",
+      "license": "CC0-1.0",
+      "bundled": true,
+      "rights": "Original compositions and geometric logos made specifically for this task. No external artwork, stock assets, customer media, music or third-party logos. ALEX RIVERA and MOTION LAB are fictional demonstration content. Font rights remain separate.",
+      "dedication": "references/README.md and public/templates/README.md",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "files": [
+        {
+          "path": "docs/assets/reference-vs-export.mp4",
+          "sha256": "fc39caac0ec25906b87277b215aaf44633342e375dfd6df7cc3480c68f87ad4c",
+          "bytes": 398496
+        },
+        {
+          "path": "public/assets/logo-original-mark.png",
+          "sha256": "fa228181a4451f3424b951584c9b74eb7576503307e27b9f808b360c7f918f83",
+          "bytes": 4906
+        },
+        {
+          "path": "public/assets/logo-title-arrows.png",
+          "sha256": "a90e680525b74057764fdcb9ce309fcf7241f97c602fadbebb35e9f8b0283b99",
+          "bytes": 3952
+        },
+        {
+          "path": "public/templates/README.md",
+          "sha256": "2efe7eca1f87afb7e6e26d0891ed6f62dd75b90be8177b19c2900a90d6004622",
+          "bytes": 1311
+        },
+        {
+          "path": "public/templates/generate_samples.py",
+          "sha256": "69d84dda097510377c8d69754000b1fb9f0f6eab2bf6e66e944a99d82b8b0062",
+          "bytes": 6695
+        },
+        {
+          "path": "public/templates/kinetic-title.mfx",
+          "sha256": "5d796ff610bf95e537a954ec3ea82b0c80d3b9b8e53692348965e8f1d6614976",
+          "bytes": 13586
+        },
+        {
+          "path": "public/templates/kinetic-title.poster.png",
+          "sha256": "b7b2f292ba927c61d5ce31e759cd3ac1a9494d8f57d9cad0b1afdd79e2886ce5",
+          "bytes": 126717
+        },
+        {
+          "path": "public/templates/logo-reveal.mfx",
+          "sha256": "c233b968a597a630152398609df9d8ea0851ebb111129900a1f79a673c4b4779",
+          "bytes": 12301
+        },
+        {
+          "path": "public/templates/logo-reveal.poster.png",
+          "sha256": "02c0d573ed2b83da55945051a7bbfc5de3433ef599e3a6f5933fed1cfcc94fc6",
+          "bytes": 76542
+        },
+        {
+          "path": "public/templates/lower-third.mfx",
+          "sha256": "4d9c69120e2c8d84ba84f6f5162d0eb02a831c4f9eebb4353f87888d3a15b08f",
+          "bytes": 16006
+        },
+        {
+          "path": "public/templates/lower-third.poster.png",
+          "sha256": "c3dc6483d946de690514b8b14b77d78b6dabcfcc8a1d7c5f5fcddcd5d575cd85",
+          "bytes": 75686
+        },
+        {
+          "path": "public/templates/manifest.json",
+          "sha256": "a74d2d7d0ef3958baf95cd42205537bd19ea42fc1f67c88cb78859e8b2e85543",
+          "bytes": 1060
+        },
+        {
+          "path": "references/README.md",
+          "sha256": "c219d5734a78c680d135f963977d6da30967abf288440f47daa6414a751e4dda",
+          "bytes": 3185
+        },
+        {
+          "path": "references/decoded-contact-sheet.png",
+          "sha256": "98a8bd1f98b3dd6b568b1a0817dab0373dc14ad3e6f04668a70be9918a936ebb",
+          "bytes": 167042
+        },
+        {
+          "path": "references/kinetic-title.mp4",
+          "sha256": "999f0bf2afa3ca540d6c51f4f1bfda27dea8e03168ae70a4690ca7d08c0de7ee",
+          "bytes": 119130
+        },
+        {
+          "path": "references/kinetic-title.poster.png",
+          "sha256": "2c0ee1f85eebb6c1ecf548f51b285ec03c11b144f2a44d848b637095c192c303",
+          "bytes": 39467
+        },
+        {
+          "path": "references/kinetic-title.reference.json",
+          "sha256": "c014c923af12173cff324d313531ff5d38d384b214e3f00e1d2557ad80ad2bae",
+          "bytes": 401
+        },
+        {
+          "path": "references/logo-reveal.mp4",
+          "sha256": "b8aa8275b6f58fea1b1e20f4c7f8e80918fb25e3c5ac8a329ad4e90398fa885e",
+          "bytes": 122265
+        },
+        {
+          "path": "references/logo-reveal.poster.png",
+          "sha256": "8746dfe71ca47c3e0e7d16aded9b5ebbb9dd4eba967aa7b312621db39b1a5d53",
+          "bytes": 21847
+        },
+        {
+          "path": "references/logo-reveal.reference.json",
+          "sha256": "6906df8fdc6512a4363cc8d895915db32945a461f69fd7a00113b1309942a45d",
+          "bytes": 416
+        },
+        {
+          "path": "references/lower-third.mp4",
+          "sha256": "385cc7dffc8d3a266c91e8bfcabe9bc4eb92dbbd067866fc455d39a3aa5b7062",
+          "bytes": 77119
+        },
+        {
+          "path": "references/lower-third.poster.png",
+          "sha256": "a4d223efaaa19c3bd744dca2114c9c40a78807717decdae3743c052505f9f6df",
+          "bytes": 25589
+        },
+        {
+          "path": "references/lower-third.reference.json",
+          "sha256": "d2fa83926c5871b5fdf938588db61f268bd1feab99e9ee60ea4a226f3e53619c",
+          "bytes": 484
+        },
+        {
+          "path": "references/manifest.json",
+          "sha256": "53cf31d4d3d2155d3b8e5d884f520d71b2bdb72bee7ddef651ec342a0adc3ea8",
+          "bytes": 4222
+        },
+        {
+          "path": "references/render_references.py",
+          "sha256": "bb8e9352b60bdfcd3ff6421886e0f47a40b49b8d74681df7cabef8ae8c54692a",
+          "bytes": 7864
+        },
+        {
+          "path": "references/verification.json",
+          "sha256": "3e54b51486e966a76b14d4d4bbf68525399f6685db8590d00be5e61101c6fda4",
+          "bytes": 2029
+        }
+      ]
+    },
+    {
+      "id": "go-standard-library-and-runtime",
+      "name": "Go standard library and runtime",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright (c) 2009 The Go Authors. All rights reserved.",
+      "bundled": "Linked into compiled Go launchers; the compiler itself is not bundled.",
+      "role": "HTTP loopback launcher, embedded files, PNG validation and PNG ZIP export use the Go standard library. go.mod declares no external modules.",
+      "notice": {
+        "path": "LICENSES/go-runtime.txt",
+        "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+        "bytes": 1479
+      },
+      "binary_hashes_included": false
+    },
+    {
+      "id": "ffmpeg-external",
+      "name": "FFmpeg optional external installation",
+      "version_observed": "6.1.1-3ubuntu5",
+      "license_observed": "GPL-2.0-or-later",
+      "bundled": false,
+      "required": false,
+      "role": "Optional MP4 and ProRes MOV export. PNG sequence export works without FFmpeg.",
+      "discovery": "The launcher looks up ffmpeg on PATH and exposes MP4 only when libx264 is present, and MOV only when prores_ks is present.",
+      "build_evidence": {
+        "version_line": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+        "gpl_enabled": true,
+        "x264_enabled": true
+      },
+      "license_evidence": "Local ffmpeg -L states GNU General Public License version 2 or any later version. This is the observed Ubuntu 6.1.1-3ubuntu5 build, not a statement about every possible FFmpeg installation.",
+      "distribution_boundary": "FFmpeg and its shared libraries are never copied into this app package. Users retain responsibility for the licenses of their separately installed build. No codec or patent-rights grant is made by this manifest."
+    },
+    {
+      "id": "original-variant-fixtures",
+      "name": "Original deterministic logo fixtures for variant workflow verification",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "rights": "Original geometric marks generated by tests/benchmark.cjs. The local fixture manifest declares no external assets and records every original PNG hash.",
+      "dedication": "The fixture generator and marks are explicitly offered under CC0-1.0 in tests/benchmark.cjs.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "files": [],
+      "distribution_note": "The CC0 fixture generator is included in tests/benchmark.cjs; generated PNG fixture files are not shipped in this source snapshot."
+    }
+  ],
+  "development_tools_not_redistributed": [
+    "Go compiler/toolchain",
+    "Python 3 and Pillow, used only by original reference/sample generation helpers",
+    "FFmpeg used to reproduce pinned reference MP4 files",
+    "Existing browser and Playwright validation tooling"
+  ],
+  "reference_integrity_receipts": [
+    {
+      "path": "references/manifest.json",
+      "sha256": "53cf31d4d3d2155d3b8e5d884f520d71b2bdb72bee7ddef651ec342a0adc3ea8",
+      "bytes": 4222
+    },
+    {
+      "path": "references/verification.json",
+      "sha256": "3e54b51486e966a76b14d4d4bbf68525399f6685db8590d00be5e61101c6fda4",
+      "bytes": 2029
+    }
+  ],
+  "excluded_from_hashes": [
+    "LICENSE-MANIFEST.json itself (avoids recursive integrity)",
+    "Compiled Go launchers and install archives (covered by package manifests)",
+    "Disposable caches, Python bytecode, Git metadata and node_modules",
+    "QA evidence other than explicitly verified original variant fixtures (selected evidence is hashed by package manifests)",
+    "User-selected media or saved user projects outside the delivered originals"
+  ],
+  "publication": "No publication, remote upload, account or paid service is performed by this manifest.",
+  "coverage": {
+    "source_roots": [
+      "LICENSES",
+      "docs",
+      "public",
+      "references",
+      "scripts",
+      "tests"
+    ],
+    "source_top_level": [
+      "LICENSE",
+      "README.md",
+      ".gitignore",
+      "go.mod",
+      "main.go"
+    ],
+    "source_and_original_fixture_files": 65,
+    "all_required_paths_classified": true,
+    "unclassified_paths": [],
+    "manifest_self_excluded": true
+  }
+}

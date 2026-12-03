@@ -1,0 +1,29 @@
+[
+  {
+    "id": "kinetic-title",
+    "name": "Kinetic title",
+    "description": "Bold two-line title with a sliding graphic. Change the headline, subheading and logo.",
+    "file": "kinetic-title.mfx",
+    "poster": "kinetic-title.poster.png",
+    "referenceThumbnail": false,
+    "thumbnailNote": "Actual Magic Effects export, frame75 at1920x1080."
+  },
+  {
+    "id": "lower-third",
+    "name": "Lower third",
+    "description": "A name, role and original geometric logo. Staggered movement keeps the introduction readable.",
+    "file": "lower-third.mfx",
+    "poster": "lower-third.poster.png",
+    "referenceThumbnail": false,
+    "thumbnailNote": "Actual Magic Effects export, frame75 at1920x1080."
+  },
+  {
+    "id": "logo-reveal",
+    "name": "Logo reveal",
+    "description": "An original rotating mark and a clear wordmark. Replace the logo and both lines of text.",
+    "file": "logo-reveal.mfx",
+    "poster": "logo-reveal.poster.png",
+    "referenceThumbnail": false,
+    "thumbnailNote": "Actual Magic Effects export, frame75 at1920x1080."
+  }
+]

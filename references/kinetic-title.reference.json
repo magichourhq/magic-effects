@@ -1,0 +1,10 @@
+{
+  "id": "kinetic-title",
+  "kind": "editable title",
+  "line_1": "MAKE IT",
+  "line_2": "MOVE",
+  "eyebrow": "A LITTLE TYPE. A LOT OF ENERGY.",
+  "footer": "MAKE EVERY FRAME YOURS",
+  "timing": {"entry_seconds": 1.65, "hold_until_seconds": 4.45, "exit_seconds": 0.55},
+  "design": "Original oversized two-line typography with two arrow cutouts in a yellow block. Warm white, yellow and charcoal."
+}

@@ -1,0 +1,134 @@
+{
+  "schema": "magic-effects.references/v1",
+  "status": "pinned original reference animations before app build clock",
+  "rights": {
+    "original_artwork": "CC0-1.0",
+    "renderer_source": "CC0-1.0",
+    "fonts": "Bitstream Vera license with DejaVu public-domain additions; see fonts/DEJAVU-LICENSE.txt",
+    "third_party_artwork": false,
+    "audio": false
+  },
+  "export_spec": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_seconds": 5,
+    "frames": 150,
+    "preview_codec": "H.264",
+    "preview_pixel_format": "yuv420p",
+    "preview_container": "MP4",
+    "color": "sRGB artwork encoded by FFmpeg defaults",
+    "audio": false,
+    "safe_margins_px": {
+      "left": 180,
+      "right": 180,
+      "top": 108,
+      "bottom": 108
+    },
+    "alpha_delivery_target": "Optional PNG RGBA sequence or supported alpha-capable video, verified separately from these opaque reference previews."
+  },
+  "references": [
+    {
+      "id": "kinetic-title",
+      "design_source": "kinetic-title.reference.json",
+      "source_sha256": "c014c923af12173cff324d313531ff5d38d384b214e3f00e1d2557ad80ad2bae",
+      "export": "kinetic-title.mp4",
+      "export_sha256": "999f0bf2afa3ca540d6c51f4f1bfda27dea8e03168ae70a4690ca7d08c0de7ee",
+      "poster": "kinetic-title.poster.png",
+      "poster_sha256": "2c0ee1f85eebb6c1ecf548f51b285ec03c11b144f2a44d848b637095c192c303",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "nb_frames": "150"
+          }
+        ],
+        "format": {
+          "duration": "5.000000"
+        }
+      }
+    },
+    {
+      "id": "logo-reveal",
+      "design_source": "logo-reveal.reference.json",
+      "source_sha256": "6906df8fdc6512a4363cc8d895915db32945a461f69fd7a00113b1309942a45d",
+      "export": "logo-reveal.mp4",
+      "export_sha256": "b8aa8275b6f58fea1b1e20f4c7f8e80918fb25e3c5ac8a329ad4e90398fa885e",
+      "poster": "logo-reveal.poster.png",
+      "poster_sha256": "8746dfe71ca47c3e0e7d16aded9b5ebbb9dd4eba967aa7b312621db39b1a5d53",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "nb_frames": "150"
+          }
+        ],
+        "format": {
+          "duration": "5.000000"
+        }
+      }
+    },
+    {
+      "id": "lower-third",
+      "design_source": "lower-third.reference.json",
+      "source_sha256": "d2fa83926c5871b5fdf938588db61f268bd1feab99e9ee60ea4a226f3e53619c",
+      "export": "lower-third.mp4",
+      "export_sha256": "385cc7dffc8d3a266c91e8bfcabe9bc4eb92dbbd067866fc455d39a3aa5b7062",
+      "poster": "lower-third.poster.png",
+      "poster_sha256": "a4d223efaaa19c3bd744dca2114c9c40a78807717decdae3743c052505f9f6df",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "nb_frames": "150"
+          }
+        ],
+        "format": {
+          "duration": "5.000000"
+        }
+      }
+    }
+  ],
+  "reproduction_files": [
+    {
+      "path": "render_references.py",
+      "sha256": "bb8e9352b60bdfcd3ff6421886e0f47a40b49b8d74681df7cabef8ae8c54692a"
+    },
+    {
+      "path": "README.md",
+      "sha256": "c219d5734a78c680d135f963977d6da30967abf288440f47daa6414a751e4dda"
+    },
+    {
+      "path": "fonts/DEJAVU-LICENSE.txt",
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+    },
+    {
+      "path": "fonts/DejaVuSans.ttf",
+      "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280"
+    },
+    {
+      "path": "fonts/DejaVuSans-Bold.ttf",
+      "sha256": "5c1247acef7f2b8522a31742c76d6adcb5569bacc0be7ceaa4dc39dd252ce895"
+    }
+  ],
+  "environment": {
+    "python": "3.12.3",
+    "pillow": "10.2.0",
+    "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+  }
+}

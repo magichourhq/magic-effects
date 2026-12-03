@@ -1,0 +1,59 @@
+{
+  "verified_at_utc": "2026-12-02T08:38:20.131002+00:00",
+  "manifest_sha256": "53cf31d4d3d2155d3b8e5d884f520d71b2bdb72bee7ddef651ec342a0adc3ea8",
+  "decode_contact_sheet": "decoded-contact-sheet.png",
+  "checks": [
+    {
+      "id": "kinetic-title",
+      "mp4_sha256_match": true,
+      "design_source_sha256_match": true,
+      "full_decode": "passed",
+      "sampled_seconds": [
+        0.5,
+        2.0,
+        4.8
+      ],
+      "sample_pixels_sha256": [
+        "69bc098ae85aec745dec07d26fa2be618c3d7949ee0f9dd6609b372670a58293",
+        "716904934e757aa6b5d4580f5bdd4ce892555463850616d76bf76b603796589c",
+        "395d0bc2fccbee834f49bd47b08d784efcffd53963b4694f8443035aac0f37a9"
+      ],
+      "distinct_temporal_samples": true
+    },
+    {
+      "id": "logo-reveal",
+      "mp4_sha256_match": true,
+      "design_source_sha256_match": true,
+      "full_decode": "passed",
+      "sampled_seconds": [
+        0.5,
+        2.0,
+        4.8
+      ],
+      "sample_pixels_sha256": [
+        "ba1c343c8a725b7c34d07b5e4ed667ce75288fc958870add41a8aae518851d7b",
+        "b3635be0135c3fd382a555a883808bf42f341248cdeb966eb5873492a1ac6129",
+        "23329954b2f8ac7d54377f5785ca27d80bf6caf5f81dec13fb5b3f8410481bcd"
+      ],
+      "distinct_temporal_samples": true
+    },
+    {
+      "id": "lower-third",
+      "mp4_sha256_match": true,
+      "design_source_sha256_match": true,
+      "full_decode": "passed",
+      "sampled_seconds": [
+        0.5,
+        2.0,
+        4.8
+      ],
+      "sample_pixels_sha256": [
+        "4ab93e532161e7eca750cc89cbfc2e086a21f994d35fd9cb8c8c96f78d2f2468",
+        "a96f64795def3d3f324a0c58ee0833c644414c77ddb0bff49b8ac89beb52a7ac",
+        "54566f40bd68e81a6c7a6502003e167e1e08f5f300bf51c7e5103e5867d145e8"
+      ],
+      "distinct_temporal_samples": true
+    }
+  ],
+  "visual_review": "Passed. Full-resolution posters and decoded MP4 contact sheet inspected. Titles, role and wordmark are legible and unclipped at hold time; samples at 0.5, 2.0 and 4.8 seconds show entry, hold and exit."
+}
